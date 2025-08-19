@@ -1,0 +1,163 @@
+[
+  {
+    "id": 1,
+    "title": "woman scarf",
+    "price": 399.99,
+    "description": "Material\tPolyester Blend\nColour Name\tMulticolour\nDepartment\tWomen",
+    "category": "Fashion",
+    "mainImage": "https://ecommerce.routemisr.com/Route-Academy-products/1680403397402-cover.jpeg",
+    "images": [
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680403397482-1.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680403397482-2.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680403397483-3.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680403397485-4.jpeg"
+    ],
+    "rating": { "rate": 4.8, "count": 420 }
+  },
+  {
+    "id": 2,
+    "title": "woman scarf",
+    "price": 89.99,
+    "description": "Stylish and durable leather backpack, perfect for travel and daily use.",
+    "category": "Fashion",
+    "mainImage": "https://ecommerce.routemisr.com/Route-Academy-products/1680403266739-cover.jpeg",
+    "images": [
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680403266805-1.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680403266806-3.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680403266806-2.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680403266807-4.jpeg"
+    ],
+    "rating": { "rate": 4.3, "count": 234 }
+  },
+  {
+    "id": 3,
+    "title": "woman scarf",
+    "price": 129.99,
+    "description": "Enjoy immersive sound and noise cancellation with our top wireless headphones.",
+    "category": "Fashion",
+    "mainImage": "https://ecommerce.routemisr.com/Route-Academy-products/1680403156501-cover.jpeg",
+    "images": [
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680403156555-3.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680403156555-2.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680403156554-1.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680403156556-4.jpeg"
+    ],
+    "rating": { "rate": 4.6, "count": 980 }
+  },
+  {
+    "id": 4,
+    "title": "woman scarf",
+    "price": 59.99,
+    "description": "Comfortable and stylish white sneakers for daily wear.",
+    "category": "Fashion",
+    "mainImage": "https://ecommerce.routemisr.com/Route-Academy-products/1680403156501-cover.jpeg",
+    "images": [
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402838330-1.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402838331-3.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402838332-4.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402838331-2.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402838332-5.jpeg"
+    ],
+    "rating": { "rate": 4.4, "count": 754 }
+  },
+  {
+    "id": 5,
+    "title": "woman scarf",
+    "price": 79.99,
+    "description": "Track your health and stay connected with this stylish smartwatch.",
+    "category": "Fashion",
+    "mainImage": "https://ecommerce.routemisr.com/Route-Academy-products/1680402563605-cover.jpeg",
+    "images": [
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402563676-2.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402563676-3.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402563677-4.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402563675-1.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402563677-5.jpeg"
+    ],
+    "rating": { "rate": 4.5, "count": 600 }
+  },
+  {
+    "id": 6,
+    "title": "T-Shirt - Route Dev Life",
+    "price": 24.99,
+    "description": "Cotton T-shirt with developer life artwork from Route Academy.",
+    "category": "women clothes",
+    "mainImage": "https://ecommerce.routemisr.com/Route-Academy-products/1680402411833-cover.jpeg",
+    "images": [
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402411883-2.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402411883-3.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402411883-1.jpeg"
+    ],
+    "rating": { "rate": 4.7, "count": 198 }
+  },
+  {
+    "id": 7,
+    "title": "T-Shirt - Route Dev Life",
+    "price": 999.99,
+    "description": "Sleek, fast, and powerful ultrabook laptop for professionals.",
+    "category": "women clothes",
+    "mainImage": "https://ecommerce.routemisr.com/Route-Academy-products/1680402295928-cover.jpeg",
+    "images": [
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402296306-3.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402296305-1.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680402296305-2.jpeg"
+    ],
+    "rating": { "rate": 4.9, "count": 305 }
+  },
+  {
+    "id": 8,
+    "title": "T-Shirt - Route Dev Life",
+    "price": 14.99,
+    "description": "Ceramic coffee mug for developers. Great for late-night coding.",
+    "category": "women clothes",
+    "mainImage": "https://ecommerce.routemisr.com/Route-Academy-products/1680401893316-cover.jpeg",
+    "images": [
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680401893496-2.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680401893496-1.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680401893497-4.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680401893496-3.jpeg"
+    ],
+    "rating": { "rate": 4.2, "count": 89 }
+  },
+  {
+    "id": 9,
+    "title": "cloth pants",
+    "price": 49.99,
+    "description": "Powerful bass and portable design for music anywhere.",
+    "category": "women clothes",
+    "mainImage": "https://ecommerce.routemisr.com/Route-Academy-products/1680401672268-cover.jpeg",
+    "images": [
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680401672624-2.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680401672623-1.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680401672624-3.jpeg"
+    ],
+    "rating": { "rate": 4.3, "count": 320 }
+  },
+  {
+    "id": 10,
+    "title": "syrup",
+    "price": 299.99,
+    "description": "Learn user experience and interface design with practical projects at Route Academy.",
+    "category": "foot",
+    "mainImage": "https://ecommerce.routemisr.com/Route-Academy-products/1680401176411-cover.jpeg",
+    "images": [
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680401176767-2.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680401176766-1.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680401176768-3.jpeg"
+    ],
+    "rating": { "rate": 4.6, "count": 210 }
+  },
+  {
+    "id": 11,
+    "title": "syrup",
+    "price": 69.99,
+    "description": "Backlit RGB mechanical keyboard with blue switches.",
+    "category": "foot",
+    "mainImage": "https://ecommerce.routemisr.com/Route-Academy-products/1680401528864-cover.jpeg",
+    "images": [
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680401528923-1.jpeg",
+      "https://ecommerce.routemisr.com/Route-Academy-products/1680401528924-2.jpeg"
+    ],
+    "rating": { "rate": 4.8, "count": 478 }
+  }
+]
